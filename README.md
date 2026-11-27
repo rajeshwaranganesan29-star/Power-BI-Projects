@@ -85,21 +85,6 @@ The report has **4 interactive pages** with slicers, drill-through style navigat
 - **DAX** – measures for Sales, Rating, No. of Items, Variation
 - **Visuals** – KPI cards, line, bar, column, pie, donut, area, funnel, treemap, matrix, slicers, bookmarks/buttons
 - **Custom visual** – Variance chart (Zebra BI-style PnA Variance)
-
----
-
-## 📸 Screenshots
-
-> Add your dashboard screenshots in a `/images` folder and link them here.
-
-| Page 1 – Overall Sales | Page 2 – Fat Content & Location |
-|---|---|
-| ![Page 1](images/page1.png) | ![Page 2](images/page2.png) |
-
-| Page 3 – Item Type & Ratings | Page 4 – Outlet Size & Type |
-|---|---|
-| ![Page 3](images/page3.png) | ![Page 4](images/page4.png) |
-
 ---
 
 ## 🔍 Key Insights
